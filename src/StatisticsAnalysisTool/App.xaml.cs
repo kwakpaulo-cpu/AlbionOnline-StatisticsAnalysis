@@ -138,8 +138,7 @@ public partial class App
                 await _trackingController.InitTrackingAsync();
                 ReportStartupProgress(100, LocalizationController.Translation("TRACKING"));
                 Current.MainWindow.Show();
-                Current.MainWindow.WindowState = WindowState.Minimized;
-                BateF.BateFHubWindow.Open();
+                BateF.BateFLogin.ShowIfNeeded();
             }
             finally
             {
